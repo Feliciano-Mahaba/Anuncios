@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainPublicar"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- FUNDO ANTIGO (IMAGEM) -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/anuncioslock_icon"
+        android:scaleType="centerCrop"/>
+
+    <!-- OVERLAY (para dar contraste e melhorar leitura) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#88000000"/>
+
+    <!-- BOTÃO VOLTAR -->
+    <ImageButton
+        android:id="@+id/btnVoltar"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_margin="16dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Voltar"/>
+
+    <!-- CONTEÚDO -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:layout_marginTop="80dp">
+
+            <!-- TÍTULO -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PUBLICAR ANÚNCIO"
+                android:textColor="#FFD700"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- TÍTULO DO ANÚNCIO -->
+            <EditText
+                android:id="@+id/edtTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Título do anúncio"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#CCCCCC"
+                android:background="#333333"
+                android:padding="12dp"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- DESCRIÇÃO -->
+            <EditText
+                android:id="@+id/edtDescricao"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:hint="Descrição do anúncio"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#CCCCCC"
+                android:gravity="top"
+                android:background="#333333"
+                android:padding="12dp"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- LOCAL (SPINNER) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selecionar Local"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="5dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerLocal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- IMAGEM PREVIEW -->
+            <ImageView
+                android:id="@+id/imgPreview"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:background="#444444"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- BOTÃO IMAGEM -->
+            <Button
+                android:id="@+id/btnImagem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Selecionar Imagem"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- BOTÃO PUBLICAR -->
+            <Button
+                android:id="@+id/btnPublicar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PUBLICAR"
+                android:textStyle="bold"
+                android:background="#FFD700"
+                android:textColor="#000000"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>
