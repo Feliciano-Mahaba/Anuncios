@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainVerAnuncio"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- =========================
+         FUNDO
+    ========================= -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/anuncioslock_icon"
+        android:scaleType="centerCrop"/>
+
+    <!-- OVERLAY ESCURO -->
+    <View
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"/>
+
+    <!-- BOTÃO VOLTAR -->
+    <ImageButton
+        android:id="@+id/btnVoltar"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_margin="16dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/voltar"
+        android:contentDescription="Voltar"/>
+
+    <!-- =========================
+         CONTEÚDO
+    ========================= -->
+    <LinearLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_marginTop="80dp">
+
+        <!-- TÍTULO APP -->
+        <TextView
+            android:id="@+id/txtApp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ANUNCIOSLOCK"
+            android:textColor="#FFD700"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- SUBTÍTULO -->
+        <TextView
+            android:id="@+id/txtTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Anúncios do Local Atual"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- BOTÃO ADICIONAR LOCAL -->
+        <Button
+            android:id="@+id/btnAdicionarLocal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ Adicionar Local"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- =========================
+             LISTA DE ANÚNCIOS (RECYCLER)
+        ========================= -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerAnuncios"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#22FFFFFF"
+            android:padding="8dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

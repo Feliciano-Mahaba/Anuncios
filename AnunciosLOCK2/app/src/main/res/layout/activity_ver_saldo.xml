@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainSaldo"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- FUNDO -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/anuncioslock_icon"
+        android:scaleType="centerCrop"/>
+
+    <!-- OVERLAY -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"/>
+
+    <!-- BOTÃO VOLTAR -->
+    <ImageButton
+        android:id="@+id/btnVoltar"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_margin="16dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/voltar"
+        android:contentDescription="Voltar"/>
+
+    <!-- CONTEÚDO -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="20dp">
+
+        <!-- APP -->
+        <TextView
+            android:id="@+id/txtApp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ANUNCIOSLOCK"
+            android:textColor="#FFD700"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- LABEL -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seu saldo atual"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- SALDO -->
+        <TextView
+            android:id="@+id/txtSaldo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0.00 Kz"
+            android:textColor="#00FFAA"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- BOTÃO ATUALIZAR -->
+        <Button
+            android:id="@+id/btnAtualizarSaldo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ATUALIZAR SALDO"
+            android:background="#FFD700"
+            android:textColor="#000000"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- HISTÓRICO -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Últimas movimentações"
+            android:textColor="#FFD700"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <ListView
+            android:id="@+id/listHistorico"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:background="#22FFFFFF"
+            android:divider="#444444"
+            android:dividerHeight="1dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fundo -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/anuncioslock_icon"
+        android:scaleType="centerCrop" />
+
+    <!-- Overlay -->
+    <View
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC1A1A2E" />
+
+    <!-- Conteúdo -->
+    <ScrollView
+        android:id="@+id/scrollMain"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- TOPO -->
+            <RelativeLayout
+                android:id="@+id/topBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp">
+
+                <!-- Botão voltar -->
+                <ImageView
+                    android:id="@+id/btnBack"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@android:drawable/ic_media_previous"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    app:tint="#FFFFFF" />
+
+                <!-- Título -->
+                <TextView
+                    android:id="@+id/txtTitulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ANUNCIOSLOC"
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:layout_centerInParent="true"/>
+            </RelativeLayout>
+
+            <!-- Subtítulo -->
+            <TextView
+                android:id="@+id/txtSubtitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Escolha uma opção"
+                android:textColor="#BBBBBB"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- GRID -->
+            <GridLayout
+                android:id="@+id/gridMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2">
+
+                <!-- PUBLICAR ANÚNCIO -->
+                <RelativeLayout
+                    android:id="@+id/cardPublicar"
+                    style="@style/CardStyle">
+
+                    <ImageView
+                        android:id="@+id/imgPublicar"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/criar"
+                        android:scaleType="centerCrop"/>
+
+                    <View
+                        android:id="@+id/overlayPublicar"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#55000000"/>
+
+                    <TextView
+                        android:id="@+id/txtPublicar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Publicar Anúncio"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_centerInParent="true"/>
+                </RelativeLayout>
+
+                <!-- VER ANÚNCIOS -->
+                <RelativeLayout
+                    android:id="@+id/cardVerAnuncios"
+                    style="@style/CardStyle">
+
+                    <ImageView
+                        android:id="@+id/imgVerAnuncios"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/criar"
+                        android:scaleType="centerCrop"/>
+
+                    <View
+                        android:id="@+id/overlayVerAnuncios"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#55000000"/>
+
+                    <TextView
+                        android:id="@+id/txtVerAnuncios"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ver Anúncios"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_centerInParent="true"/>
+                </RelativeLayout>
+
+                <!-- ADICIONAR LOCAL -->
+                <RelativeLayout
+                    android:id="@+id/cardAdicionarLocal"
+                    style="@style/CardStyle">
+
+                    <ImageView
+                        android:id="@+id/imgAdicionarLocal"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/local"
+                        android:scaleType="centerCrop"/>
+
+                    <View
+                        android:id="@+id/overlayAdicionarLocal"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#55000000"/>
+
+                    <TextView
+                        android:id="@+id/txtAdicionarLocal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Adicionar Local"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_centerInParent="true"/>
+                </RelativeLayout>
+
+                <!-- VER SALDO -->
+                <RelativeLayout
+                    android:id="@+id/cardSaldo"
+                    style="@style/CardStyle">
+
+                    <ImageView
+                        android:id="@+id/imgSaldo"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/saldo"
+                        android:scaleType="centerCrop"/>
+
+                    <View
+                        android:id="@+id/overlaySaldo"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#55000000"/>
+
+                    <TextView
+                        android:id="@+id/txtSaldo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ver Saldo"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_centerInParent="true"/>
+                </RelativeLayout>
+
+
+
+                <!-- DEFINIÇÕES -->
+                <RelativeLayout
+                    android:id="@+id/cardDefinicoes"
+                    style="@style/CardStyle">
+
+                    <ImageView
+                        android:id="@+id/imgDefinicoes"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/config"
+                        android:scaleType="centerCrop"/>
+
+                    <View
+                        android:id="@+id/overlayDefinicoes"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#55000000"/>
+
+                    <TextView
+                        android:id="@+id/txtDefinicoes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Definições"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_centerInParent="true"/>
+                </RelativeLayout>
+
+                <!-- SAIR -->
+                <RelativeLayout
+                    android:id="@+id/cardSair"
+                    style="@style/CardStyle">
+
+                    <ImageView
+                        android:id="@+id/imgSair"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/sair"
+                        android:scaleType="centerCrop"/>
+
+                    <View
+                        android:id="@+id/overlaySair"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#55000000"/>
+
+                    <TextView
+                        android:id="@+id/txtSair"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sair"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_centerInParent="true"/>
+                </RelativeLayout>
+
+            </GridLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
